@@ -1,10 +1,3 @@
-export function itensDeLista1EstaoEmLista2(
-  lista1: any[],
-  lista2: any[]
-) {
-  return lista1.every(itemLista1 =>
-    lista2.some(itemLista2 =>
-      itemLista2.id === itemLista1.id
-    )
-  );
+export function itensDeLista1EstaoEmLista2(lista1: unknown[], lista2: unknown[]) {
+  return lista1.some((itemLista1) => lista2.includes(itemLista1));
 }

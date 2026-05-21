@@ -24,7 +24,7 @@ export default {
       // Se sim, devemos retornar `true`
 
       const possoFazerReceita = itensDeLista1EstaoEmLista2(receita.ingredientes, this.ingredientes);
-      console.log('receita', receita);
+      console.log('receita', receita.ingredientes);
       console.log('ingredientes da receita', this.ingredientes);
       console.log('possoFazerReceita', possoFazerReceita);
 
